@@ -4,8 +4,6 @@
 
 <br clear="both">
 
-<div class="tenor-gif-embed" data-postid="14832460" data-share-method="host" data-aspect-ratio="1.02236" data-width="100%"><a href="https://tenor.com/view/chika-happy-spin-gif-14832460">Chika Happy GIF</a>from <a href="https://tenor.com/search/chika-gifs">Chika GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
-###
 
 <p align="left">I am a passionate Full Stack Developer interested in building modern web applications and ERP systems. I enjoy working on both frontend and backend development and continuously learning new technologies.<br><br>On the frontend, I use HTML, CSS, and JavaScript to create responsive and user-friendly interfaces. On the backend, I work with Python, Java, and MySQL, building APIs with FastAPI and integrating systems like Odoo ERP to deliver scalable solutions.<br><br></p> 
 
